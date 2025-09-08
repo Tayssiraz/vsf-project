@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Appel à Candidature – VSFR</title>
+  <meta name="description" content="Appel à candidature – Volontariat Sans Frontières (VSFR). Étudiant(e)s et diplômé(e)s en Informatique, Économie, Droit, Langues sont encouragé(e)s à postuler."/>
+  <style>
+    :root{
+      --bg:#0f172a;        /* slate-900 */
+      --card:#0b1225;      /* deeper slate */
+      --text:#e5e7eb;      /* gray-200 */
+      --muted:#94a3b8;     /* slate-400 */
+      --accent:#38bdf8;    /* sky-400 */
+      --accent-2:#22d3ee;  /* cyan-400 */
+      --ring:rgba(56,189,248,.35);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+      background: radial-gradient(1200px 1200px at 10% -10%, rgba(56,189,248,.15), transparent 40%),
+                  radial-gradient(900px 900px at 110% 10%, rgba(34,211,238,.12), transparent 45%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    .wrap{
+      max-width:960px; margin:auto; padding:48px 16px;
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.03), transparent 70%),
+                  var(--card);
+      backdrop-filter:saturate(140%) blur(6px);
+      border:1px solid rgba(148,163,184,.15);
+      border-radius:20px; padding:28px;
+      box-shadow: 0 20px 40px rgba(2,6,23,.35);
+    }
+    h1{font-size:clamp(1.6rem,3.5vw,2.2rem); margin:0 0 8px}
+    .sub{color:var(--muted); margin:0 0 18px; font-size:clamp(.95rem,2.2vw,1.05rem)}
+    p{margin:0 0 14px}
+    strong{color:#fff}
+    .list{margin:10px 0 0 0; padding-left:18px}
+    .cta{
+      display:flex; gap:12px; flex-wrap:wrap; margin-top:22px
+    }
+    .btn, .link{
+      display:inline-flex; align-items:center; justify-content:center; gap:8px;
+      padding:12px 18px; border-radius:12px; text-decoration:none; font-weight:600;
+      transition:.2s ease; border:1px solid transparent;
+    }
+    .btn{
+      background:linear-gradient(90deg,var(--accent),var(--accent-2));
+      color:#06141f; box-shadow:0 10px 24px var(--ring);
+    }
+    .btn:hover{transform:translateY(-1px)}
+    .link{color:var(--text); border-color:rgba(148,163,184,.2)}
+    .link:hover{border-color:rgba(148,163,184,.4)}
+    .meta{
+      margin-top:20px; padding-top:16px; border-top:1px dashed rgba(148,163,184,.25);
+      color:var(--muted); font-size:.95rem
+    }
+    .pill{
+      display:inline-block; font-size:.85rem; color:#06141f; font-weight:700;
+      background:linear-gradient(90deg,var(--accent),var(--accent-2));
+      padding:6px 10px; border-radius:999px; margin-bottom:14px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .btn:hover{transform:none}
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card" role="article" aria-labelledby="title">
+      <span class="pill">Appel à Candidature</span>
+      <h1 id="title">Association <strong>Volontariat Sans Frontières (VSF)</strong></h1>
+      <p class="sub">Rejoins une équipe dynamique et engagée pour des actions de sensibilisation, de formation et de développement communautaire.</p>
+
+      <p>L’Association de Volontariat <strong>Sans Frontières (VSFR)</strong> lance un appel à candidature pour rejoindre son équipe. Nous recherchons des jeunes motivé(e)s, passionné(e)s par le travail associatif et désireux de contribuer activement à des projets à impact positif sur la société.</p>
+
+      <p>Les personnes intéressées par les domaines de <strong>Informatique</strong>, <strong>Économie</strong>, <strong>Droit</strong> et <strong>Langues</strong> sont particulièrement encouragé(e)s à postuler.</p>
+
+      <p><strong>Les candidat(e)s intéressé(e)s sont invité(e)s à&nbsp;:</strong></p>
+      <ol class="list">
+        <li><strong>Remplir le formulaire</strong> via ce lien&nbsp;: 
+          <!-- Remplace #FORM_LINK# par le lien réel du formulaire -->
+          <a class="link" href="#FORM_LINK#" target="_blank" rel="noopener">Lien du formulaire</a>
+        </li>
+        <li><strong>Envoyer leur CV et une lettre de motivation</strong> à l’adresse&nbsp;: 
+          <a class="link" href="mailto:communication.vsfr@gmail.com">communication.vsfr@gmail.com</a>
+        </li>
+      </ol>
+
+      <div class="cta">
+        <a class="btn" href="#FORM_LINK#" target="_blank" rel="noopener" aria-label="Remplir le formulaire de candidature">Remplir le formulaire</a>
+        <a class="link" href="https://www.vsf-chenini.com" target="_blank" rel="noopener" aria-label="Visiter le site de VSFR">www.vsf-chenini.com</a>
+      </div>
+
+      <p class="meta">Pour en savoir plus sur l’association et ses activités, visitez notre site web&nbsp;:
+        <a class="link" href="https://www.vsf-chenini.com" target="_blank" rel="noopener">www.vsf-chenini.com</a>.
+      </p>
+    </article>
+  </main>
+</body>
+</html>
